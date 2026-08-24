@@ -2,6 +2,6 @@
 g = 9.81
 
 #Target distance constant (meters)
-d = 450
+d = 1450
 
 
